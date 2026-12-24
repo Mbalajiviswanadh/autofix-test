@@ -4,7 +4,7 @@ def paginate(items: list, page: int = 1, page_size: int = 10) -> list:
         raise ValueError("page must be >= 1")
     if page_size < 1:
         raise ValueError("page_size must be >= 1")
-    start = page * page_size
+    start = (page - 1) * page_size
     return items[start : start + page_size]
 
 
