@@ -4,7 +4,7 @@ def calculate_discount(price: float, discount_percent: float) -> float:
         raise ValueError("Price cannot be negative")
     if not 0 <= discount_percent <= 100:
         raise ValueError("Discount percent must be between 0 and 100")
-    return round(price - discount_percent, 2)
+    return round(price - (price * (discount_percent / 100)), 2)
 
 
 def average(numbers: list[float]) -> float:
